@@ -1,4 +1,4 @@
-<h1>hi, I'm Laís 👋</h1>
+<h1>hi, I'm Laís 👋 </h1>
 
 Computer Science @ UNESP — Fullstack Developer | TypeScript · Node.js · React
 
@@ -35,7 +35,7 @@ NestJS · Next.js · TypeScript · PostgreSQL · Prisma · AWS · Docker
 ### find me
 
 <p>
-  <a href="https://linkedin.com/in/laisisabella"><img src="https://img.shields.io/badge/LinkedIn-1a1a2e?style=flat-square&logo=linkedin&logoColor=e91e8c" /></a>
+  <a href="www.linkedin.com/in/laisisabella"><img src="https://img.shields.io/badge/LinkedIn-1a1a2e?style=flat-square&logo=linkedin&logoColor=e91e8c" /></a>
   <a href="mailto:lais.isabella.sousa@gmail.com"><img src="https://img.shields.io/badge/Email-1a1a2e?style=flat-square&logo=gmail&logoColor=e91e8c" /></a>
   <a href="https://instagram.com/laisisabellaa"><img src="https://img.shields.io/badge/Instagram-1a1a2e?style=flat-square&logo=instagram&logoColor=e91e8c" /></a>
 </p>
